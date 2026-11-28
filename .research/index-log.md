@@ -8958,3 +8958,9 @@
 - Stacks anchor block: `9603651`
 - Source index verified: `2026-11-28`
 - Citation layer: Stacks mainnet
+
+## 2026-11-28T19:03:37Z
+
+- Stacks anchor block: `9604094`
+- Source index verified: `2026-11-28`
+- Citation layer: Stacks mainnet
