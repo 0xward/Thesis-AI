@@ -10710,3 +10710,9 @@
 - Stacks anchor block: `9874597`
 - Source index verified: `2026-12-31`
 - Citation layer: Stacks mainnet
+
+## 2027-01-01T01:29:57Z
+
+- Stacks anchor block: `9875047`
+- Source index verified: `2027-01-01`
+- Citation layer: Stacks mainnet
